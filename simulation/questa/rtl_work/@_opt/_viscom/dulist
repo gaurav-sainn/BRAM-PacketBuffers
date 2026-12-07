@@ -1,0 +1,2 @@
+1 18 packet_buffer_bram 4 fast 69 C:/QuartusPrimeProjects/BRAM_PacketBuffers/simulation/questa/rtl_work 0 0 0 0 315 0
+1 21 tb_packet_buffer_bram 4 fast 69 C:/QuartusPrimeProjects/BRAM_PacketBuffers/simulation/questa/rtl_work 0 0 180224 0 329 0
